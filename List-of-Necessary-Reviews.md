@@ -2,10 +2,10 @@ This is the list of all necessary reviews, and their status.  Ones with a ⭐ ar
 
 ## Intro
 
-Intro to Jupyter [link](https://comet.arts.ubc.ca/docs/econ_intro/intro_jupyter/intro_to_jupyter.html)
-Intro to R [link](https://comet.arts.ubc.ca/docs/econ_intro/intro_r/introduction_to_R.html)
-Intro to Data I [link](https://comet.arts.ubc.ca/docs/econ_intro/intro_to_data/intro_to_data.html)
-Intro to Data II ⭐ [link](https://comet.arts.ubc.ca/docs/econ_intro/intro_to_data/intro_to_data2.html)
+* Intro to Jupyter [link](https://comet.arts.ubc.ca/docs/econ_intro/intro_jupyter/intro_to_jupyter.html)
+* Intro to R [link](https://comet.arts.ubc.ca/docs/econ_intro/intro_r/introduction_to_R.html)
+* Intro to Data I [link](https://comet.arts.ubc.ca/docs/econ_intro/intro_to_data/intro_to_data.html)
+* Intro to Data II ⭐ [link](https://comet.arts.ubc.ca/docs/econ_intro/intro_to_data/intro_to_data2.html)
 
 ## ECON 325
 
@@ -22,11 +22,11 @@ Intro to Data II ⭐ [link](https://comet.arts.ubc.ca/docs/econ_intro/intro_to_d
 
 ## ECON 326
 
-Review of Basic Statistics [link](https://comet.arts.ubc.ca/docs/econ_326/review/review_of_basic_stats.html)
-Simple Regression [link](https://comet.arts.ubc.ca/docs/econ_326/simple_regression/simple_regression.html)
-Multiple Regression [link](https://comet.arts.ubc.ca/docs/econ_326/multiple_regression/multiple_regression1.html)
-Issues in Regression [link](https://comet.arts.ubc.ca/docs/econ_326/issues_in_regression/issues_in_regression.html)
-Interactions [link](https://comet.arts.ubc.ca/docs/econ_326/interactions/interactions.html)
-Final Project ⭐ [link](https://comet.arts.ubc.ca/docs/econ_326/project/project_1.html)
+* Review of Basic Statistics [link](https://comet.arts.ubc.ca/docs/econ_326/review/review_of_basic_stats.html)
+* Simple Regression [link](https://comet.arts.ubc.ca/docs/econ_326/simple_regression/simple_regression.html)
+* Multiple Regression [link](https://comet.arts.ubc.ca/docs/econ_326/multiple_regression/multiple_regression1.html)
+* Issues in Regression [link](https://comet.arts.ubc.ca/docs/econ_326/issues_in_regression/issues_in_regression.html)
+* Interactions [link](https://comet.arts.ubc.ca/docs/econ_326/interactions/interactions.html)
+* Final Project ⭐ [link](https://comet.arts.ubc.ca/docs/econ_326/project/project_1.html)
 
 More to come, soon!
